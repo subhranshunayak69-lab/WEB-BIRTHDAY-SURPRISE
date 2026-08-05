@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimalist Motion Graphic Experience</title>
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- GSAP Core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- Clean Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;800&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <audio id="audio-track" src="audio.mp3" preload="auto"></audio>
+
+  <!-- Start Screen -->
+  <div id="start-overlay">
+    <button id="play-btn">PLAY TO EXPERIENCE</button>
+  </div>
+
+  <!-- Main Reel Container -->
+  <main id="reel-container">
+
+    <!-- MINIMALIST FADED FLORAL: Top-Right Corner -->
+    <div class="corner-flower top-right">
+      <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.65">
+          <!-- Soft Faded Petal Shapes (Watercolor wash style) -->
+          <ellipse cx="115" cy="45" rx="18" ry="32" transform="rotate(15 115 45)" fill="#D9C5B2" opacity="0.45"/>
+          <ellipse cx="130" cy="70" rx="16" ry="30" transform="rotate(65 130 70)" fill="#E2B7AA" opacity="0.4"/>
+          <ellipse cx="105" cy="85" rx="18" ry="32" transform="rotate(125 105 85)" fill="#D9C5B2" opacity="0.45"/>
+          <ellipse cx="80" cy="65" rx="16" ry="28" transform="rotate(-30 80 65)" fill="#C3CDB8" opacity="0.35"/>
+          <ellipse cx="95" cy="40" rx="15" ry="28" transform="rotate(-70 95 40)" fill="#E2B7AA" opacity="0.4"/>
+
+          <!-- Faded Stem & Leaves -->
+          <path d="M105 65 Q130 110 150 140" stroke="#7A8071" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.5" fill="none"/>
+          <path d="M122 92 C138 88, 145 75, 148 62 C135 68, 126 80, 122 92 Z" fill="#9BA88D" opacity="0.35"/>
+
+          <!-- Minimal Line Art Petal Outlines -->
+          <path d="M105 65 C110 35, 125 30, 118 15 C108 30, 102 45, 105 65 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M105 65 C135 55, 145 68, 158 60 C142 75, 125 75, 105 65 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M105 65 C120 90, 115 105, 102 115 C95 100, 98 82, 105 65 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M105 65 C80 80, 68 70, 55 78 C70 60, 85 58, 105 65 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M105 65 C88 45, 82 30, 80 18 C92 30, 98 45, 105 65 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+
+          <!-- Minimal Stamen Dots -->
+          <circle cx="105" cy="65" r="2.5" fill="#524942" opacity="0.7"/>
+          <circle cx="102" cy="61" r="1" fill="#524942" opacity="0.5"/>
+          <circle cx="109" cy="63" r="1" fill="#524942" opacity="0.5"/>
+          <circle cx="106" cy="69" r="1" fill="#524942" opacity="0.5"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- MINIMALIST FADED FLORAL: Bottom-Left Corner -->
+    <div class="corner-flower bottom-left">
+      <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.65">
+          <!-- Soft Faded Petal Shapes -->
+          <ellipse cx="45" cy="115" rx="18" ry="32" transform="rotate(-15 45 115)" fill="#D9C5B2" opacity="0.45"/>
+          <ellipse cx="30" cy="90" rx="16" ry="30" transform="rotate(-65 30 90)" fill="#E2B7AA" opacity="0.4"/>
+          <ellipse cx="55" cy="75" rx="18" ry="32" transform="rotate(-125 55 75)" fill="#D9C5B2" opacity="0.45"/>
+          <ellipse cx="80" cy="95" rx="16" ry="28" transform="rotate(30 80 95)" fill="#C3CDB8" opacity="0.35"/>
+          <ellipse cx="65" cy="120" rx="15" ry="28" transform="rotate(70 65 120)" fill="#E2B7AA" opacity="0.4"/>
+
+          <!-- Faded Stem & Leaves -->
+          <path d="M55 95 Q30 50 10 20" stroke="#7A8071" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.5" fill="none"/>
+          <path d="M38 68 C22 72, 15 85, 12 98 C25 92, 34 80, 38 68 Z" fill="#9BA88D" opacity="0.35"/>
+
+          <!-- Minimal Line Art Petal Outlines -->
+          <path d="M55 95 C50 125, 35 130, 42 145 C52 130, 58 115, 55 95 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M55 95 C25 105, 15 92, 2 100 C18 85, 35 85, 55 95 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M55 95 C40 70, 45 55, 58 45 C65 60, 62 78, 55 95 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M55 95 C80 80, 92 90, 105 82 C90 100, 75 102, 55 95 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+          <path d="M55 95 C72 115, 78 130, 80 142 C68 130, 62 115, 55 95 Z" stroke="#685E55" stroke-width="1" stroke-linecap="round" fill="none"/>
+
+          <!-- Minimal Stamen Dots -->
+          <circle cx="55" cy="95" r="2.5" fill="#524942" opacity="0.7"/>
+          <circle cx="58" cy="99" r="1" fill="#524942" opacity="0.5"/>
+          <circle cx="51" cy="97" r="1" fill="#524942" opacity="0.5"/>
+          <circle cx="54" cy="91" r="1" fill="#524942" opacity="0.5"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Dynamic Falling Petals -->
+    <div id="petals-container"></div>
+
+    <!-- SCENE 1: Envelope Opening Intro -->
+    <section class="scene" id="scene-1">
+      <p class="sub-label">A SPECIAL MEMORY</p>
+      <div class="envelope-wrapper" id="envelope">
+        <div class="envelope-liner"></div>
+        <div class="envelope-back"></div>
+        
+        <div class="envelope-card" id="env-photo">
+          <img src="p1.jpg" alt="Envelope Memory">
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap" id="env-flap">
+          <div class="wax-seal" id="seal">✨</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 2: Clean Kinetic Title -->
+    <section class="scene" id="scene-2">
+      <div class="intro-box">
+        <p class="sub-label">heyysubh</p>
+        <h1 class="clean-heading" id="text-1">MADE BY HEYYSUBH</h1>
+      </div>
+    </section>
+
+    <!-- SCENE 3: Dual Minimal Photo Reveal -->
+    <section class="scene" id="scene-3">
+      <p class="scene-caption">MADE BY HEYYSUBH</p>
+      <div class="dual-photo-grid">
+        <div class="clean-card c1"><img src="p2.jpg" alt="Memory 2"></div>
+        <div class="clean-card c2"><img src="p3.jpg" alt="Memory 3"></div>
+      </div>
+    </section>
+
+    <!-- SCENE 4: Minimalist Typography & Triple Strip -->
+    <section class="scene" id="scene-4">
+      <h2 class="bold-minimal-text">MADE BY HEYYSUBH</h2>
+      <div class="photo-row">
+        <div class="row-card"><img src="p4.jpg" alt="Memory 4"></div>
+        <div class="row-card"><img src="p5.jpg" alt="Memory 5"></div>
+        <div class="row-card"><img src="p6.jpg" alt="Memory 6"></div>
+      </div>
+    </section>
+
+    <!-- SCENE 5: Clean 4-Grid Layout -->
+    <section class="scene" id="scene-5">
+      <div class="grid-layout">
+        <div class="grid-card"><img src="p7.jpg" alt="Memory 7"></div>
+        <div class="grid-card"><img src="p8.jpg" alt="Memory 8"></div>
+        <div class="grid-card"><img src="p9.jpg" alt="Memory 9"></div>
+        <div class="grid-card"><img src="p10.jpg" alt="Memory 10"></div>
+      </div>
+      <p class="grid-caption">MADE BY HEYYSUBH</p>
+    </section>
+
+    <!-- SCENE 6: Single Focused Highlight -->
+    <section class="scene" id="scene-6">
+      <div class="hero-photo-wrapper">
+        <div class="hero-card"><img src="p11.jpg" alt="Memory 11"></div>
+        <p class="hero-caption">MADE BY HEYYSUBH</p>
+      </div>
+    </section>
+
+    <!-- SCENE 7: Outro Message & Final Photos -->
+    <section class="scene" id="scene-7">
+      <div class="final-stack">
+        <div class="stack-card s1"><img src="p12.jpg" alt="Memory 12"></div>
+        <div class="stack-card s2"><img src="p13.jpg" alt="Memory 13"></div>
+      </div>
+      <h1 class="final-title">Happy Birthday</h1>
+      <p class="final-sub">Wishing you the absolute best ✨</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
