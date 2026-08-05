@@ -92,28 +92,6 @@ Every transition is carefully animated to create a smooth and emotional storytel
 
 ---
 
-# 📧 Email Notification Setup
-
-This project includes an **optional email notification feature**.
-
-When the recipient clicks **"Yes"**, you can automatically receive an email notification in your inbox.
-
-## Enable Email Notifications
-
-1. Create a free account on **Formspree**.
-2. Create a new form.
-3. Copy your **Form Endpoint URL**.
-4. Open `script.js`.
-5. Find the Formspree endpoint (or placeholder URL).
-6. Replace it with **your own Formspree endpoint**.
-7. Save the file and deploy your website.
-
-After setup, you'll receive an email every time someone clicks **"Yes"**.
-
-> **Important:** This feature is disabled by default until you connect your own Formspree endpoint. Each user should use their own endpoint to keep their email private.
-
----
-
 # 🚀 Getting Started
 
 ## Clone the Repository
