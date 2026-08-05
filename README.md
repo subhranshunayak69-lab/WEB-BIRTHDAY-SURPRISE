@@ -119,7 +119,7 @@ After setup, you'll receive an email every time someone clicks **"Yes"**.
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/subhranshunayak69-lab/WEB-BIRTHDAY-SURPRISE.git
 ```
 
 ## Navigate to the Project
